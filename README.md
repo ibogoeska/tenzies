@@ -1,16 +1,93 @@
-# React + Vite
+# 🎲 Tenzies Game (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React implementation of the classic **Tenzies** dice game, featuring a timer, roll counter, keyboard controls, persistent best scores, and responsive design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+👉 _()_
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🕹️ How to Play
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Click **Start** to begin the game
+2. Roll the dice until all dice show the same value
+3. Click individual dice to **hold** them between rolls
+4. Try to win in the **fewest rolls** and **shortest time**
+
+---
+
+## ✨ Features
+
+- 🎲 Dice roll & hold mechanics
+- ⏱️ Game timer (pauses on tab inactivity)
+- 🔢 Roll counter
+- 🏆 Best time & best rolls saved in **localStorage**
+- ⌨️ Keyboard shortcuts
+  - `Space` → Roll / Start
+  - `Enter` → New game (after win)
+
+- 🎉 Confetti animation on win
+- 📱 Fully responsive (mobile-friendly)
+- ♿ Accessible (ARIA attributes, keyboard support)
+
+---
+
+## 🧠 Tech Stack
+
+- **React**
+- Custom React Hooks
+  - `useDice`
+  - `useTimer`
+  - `useBestScore`
+  - `useWindowSize`
+
+- CSS for animations & layout
+- Local Storage for persistence
+
+---
+
+## 🗂️ Project Structure
+
+```
+src/
+│
+├── components/
+│   ├── Die.jsx
+│   └── DiceFace.jsx
+│
+├── hooks/
+│   ├── useDice.js
+│   ├── useTimer.js
+│   ├── useBestScore.js
+│   └── useWindowSize.js
+│
+├── App.jsx
+└── index.css
+```
+
+---
+
+## ⚙️ Setup & Run Locally
+
+```bash
+git clone https://github.com/ibogoeska/tenzies.git
+npm install
+npm run dev
+```
+
+---
+
+## 📌 Future Improvements
+
+- Dice roll animations
+- Sound effects / haptic feedback
+- Difficulty modes
+- Leaderboard or session stats
+- PWA support
+
+---
+
+Built with ❤️ using React
