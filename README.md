@@ -6,7 +6,7 @@ A modern React implementation of the classic **Tenzies** dice game, featuring a 
 
 ## 🚀 Live Demo
 
-👉 _()_
+👉 _https://tenziegamie.netlify.app/_
 
 ---
 
